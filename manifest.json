@@ -1,0 +1,11 @@
+{
+  "format": "openssl enc -aes-256-cbc -salt -pbkdf2 -iter 600000, base64 split",
+  "original_file": "enhance-fishing-game-mechanics__2.zip",
+  "original_bytes": 10189918,
+  "original_sha256": "dc6c374712cbdfdc6393848d942887dbf7cef3b1b744d8c81c069c8346899ec9",
+  "encrypted_bytes": 10189936,
+  "encrypted_sha256": "c49dece705a38b1ce65f44a61919375303b3f368c341a2320364816f81d52db0",
+  "part_count": 477,
+  "part_max_bytes": 28500,
+  "decrypt": "cat part*.txt | base64 -d > project.zip.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.zip.enc -out project.zip -pass pass:[PASSWORD]"
+}
